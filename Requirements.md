@@ -3,3 +3,4 @@
     - The old weight and date must be persisted.
     - The new weight must be attached to the date when it was created.
 - The user must be able to see its own weight evolution in a graph.
+- The user must be able to create its own user with its own credentials.
