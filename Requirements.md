@@ -1,0 +1,5 @@
+- The user must be able to create their own training set with the repetitions, date and initial weight.
+- The user must be able to update the weight of each exercise in a set.
+    - The old weight and date must be persisted.
+    - The new weight must be attached to the date when it was created.
+- The user must be able to see its own weight evolution in a graph.
