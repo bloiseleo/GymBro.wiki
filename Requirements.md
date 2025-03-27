@@ -4,3 +4,4 @@
     - The new weight must be attached to the date when it was created.
 - The user must be able to see its own weight evolution in a graph.
 - The user must be able to create itself defining their credentials.
+- The user can only perform any action if they're authenticated. 
