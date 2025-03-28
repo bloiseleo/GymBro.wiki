@@ -1,4 +1,4 @@
-> The determined prefix code for every use case in this project is GY.
+The determined prefix code for every use case in this project is GY.
 
 # Kinds of Training Sets
 - Default Training Set or Fixed Training Set
@@ -9,5 +9,12 @@
     - You would start with a number of repetitions and a weight. It would lead you to failure. Then, you lower the repetitions and weight and keep going until you cannot make the training set anymore.
 
 # Use cases
-### [GY-1] Create Training Set
+Template for describing a use case:
+### [GY-X] Use Case Name
+- Main Goal: Here you will describe what this use case will allow the user to execute through this use case.
+- Main Scenario:
+    1. Here you will describe in bullet points the main scenario.
+- Exception Scenario:
+    1. Here you will define from where the actor must be in order to trigger this scenario.
+    2. Here you will describe the exeception scenario using bullet points.
 
