@@ -19,4 +19,28 @@ Template for describing a use case:
 - [Exception Scenario] Name:
     1. Here you will define from where the actor must be in order to trigger this scenario.
     2. Here you will describe the exeception scenario using bullet points.
-
+### [GY-1] Register User
+- Main Goal: The object of this use case is to allow the user to create their own account.
+- Main Scenario:
+    1. The anonymous user access the register page.
+    2. The anonymous user fulfill the information needed.
+       - username
+       - password
+       - confirm password
+    3. The anonymous user clicks on submit.
+    4. The system validates the user credential, create the user and persist it.
+    5. The system sent CREATED response.
+    6. The user see the modal with the success message.
+    7. The user is redirected to the login page.
+- [Exception Scenario] Username already exists:
+    1. The anonymous user must be at 3.
+    2. The system validates the user credential.
+    3. The system sent UNPROCESSABLE ENTITY response.
+    4. The user see "Username username_informed already taken. Please choose another." below the username input.
+    5. The system highlights the input with the bad data.
+    6. The user won't be able to click in submit until he fix the problem.
+- [Exception Scenario] Internal System Error:
+    1. The user may be in any step.
+    2. The user submits the form.
+    3. The system returns Internal Server Error.
+    4. The user is redirected to the Offline page.
