@@ -1,3 +1,3 @@
 Anyone who goes to the gym and is aiming for hypertrophy needs to track their strength progression. This can be done through supervision from a personal trainer, or the person can do it by themselves. If they can't afford a personal trainer, they would need to learn more about training and try to apply these new techniques and principles to their workouts.
 
-Apps were created to help those people to manage their own workouts, but, even if a lot of options exists, they often belongs to the gym and they cannot be used to track their personal sets.
+Apps were created to help those people to manage their own workouts, but, even if a lot of options exists, they often belongs to the gym and they cannot be used to track their personal sets. Besides, usually, gym applications have a lot of features, which may confuse the user. Then, the goal is to build a minimal application that does one thing very well.
