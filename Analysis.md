@@ -1,6 +1,8 @@
 The determined prefix code for every use case in this project is GY.
 
-# Kinds of Training Sets
+# Training Sets
+Training sets are a set of training items that an user must execute in a gym. We may have some kinds of training sets:
+
 - Default Training Set or Fixed Training Set
     - You would do a fixed number of repetitions for a number of times. For example 3x12.
 - Pyramid Training Set 
