@@ -14,7 +14,7 @@ Template for describing a use case:
 - Main Goal: Here you will describe what this use case will allow the user to execute through this use case.
 - Main Scenario:
     1. Here you will describe in bullet points the main scenario.
-- Exception Scenario:
+- [Exception Scenario] Name:
     1. Here you will define from where the actor must be in order to trigger this scenario.
     2. Here you will describe the exeception scenario using bullet points.
 
