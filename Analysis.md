@@ -39,6 +39,11 @@ Template for describing a use case:
     4. The user see "Username username_informed already taken. Please choose another." below the username input.
     5. The system highlights the input with the bad data.
     6. The user won't be able to click in submit until he fix the problem.
+- [Exception Scenario] Invalid data provided:
+    1. The anonymous user must be at 3.
+    2. The system validates the user information.
+    3. The system present the user with the error next to the incorrect field.
+    4. The user won't be able to click in submit until he fix the problem.
 - [Exception Scenario] Internal System Error:
     1. The user may be in any step.
     2. The user submits the form.
