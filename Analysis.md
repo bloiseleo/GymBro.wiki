@@ -19,6 +19,21 @@ Template for describing a use case:
 - [Exception Scenario] Name:
     1. Here you will define from where the actor must be in order to trigger this scenario.
     2. Here you will describe the exeception scenario using bullet points.
+### [GY-2] Login User
+- Main Goal: The object of this use case is to allow the user to logging into their own account.
+- Main Scenario:
+    1. The anonymous user access the login page.
+    2. The anonymous user fulfill the information needed.
+       - username
+       - password
+    3. The anonymous user clicks on submit.
+    4. The system validates the user credentials and returns the authentication token.
+    5. The user is redirected to the home page.
+- [Exception Scenario] Invalid credentials:
+    1. The anonymous user clicked on submit with invalid credentails.
+    2. The system validates the user credentails and returns an unauthorized exception.
+    3. The system alerts the user of it.
+    4. The anonymous user is able to try again.
 ### [GY-1] Register User
 - Main Goal: The object of this use case is to allow the user to create their own account.
 - Main Scenario:
